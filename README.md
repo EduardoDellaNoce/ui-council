@@ -2,8 +2,8 @@
 
 Get independent visual feedback on user interfaces, figures, and plots.
 Reviewers score the visuals in each round, and their feedback guides revisions.
-The loop stops when every score meets the target or all scores stay high
-for several rounds.
+The loop stops when every score meets the target, progress stalls, or the
+round limit is reached.
 
 ## Install
 
@@ -41,9 +41,12 @@ the agent to “run ui council on the results chart, focusing on readability
 and color accessibility.” Explain what the visual should communicate.
 For interactive work, describe the main tasks and states.
 
-The first round reviews screenshots of the current design. Later rounds use
-updated screenshots so the reviewers can judge the changes. See
-[SKILL.md](SKILL.md) for scoring and stopping rules.
+Use the same set of cases, window sizes, and states in every round where
+applicable. Run basic checks for issues such as clipped text and poor
+contrast. Each new round uses fresh reviewers and side-by-side screenshots.
+Reviewers separate defects from preferences. The loop ends when it reaches
+the score target, stalls, or hits the 20-round limit. See [SKILL.md](SKILL.md)
+for the scoring and stopping rules.
 
 ## Credit and license
 
