@@ -9,7 +9,9 @@ metadata:
 
 # ui-council
 
-This is a workflow for improving UIs, figures, plots, or other visual objects. tl;dr: use independent delegates (one GPT-6.1-Sol-xhigh, one Opus-5.5-xhigh) to review the relevant visuals in a loop. 
+This is a workflow for improving UIs, figures, plots, or other visual objects. tl;dr: use the following independent delegates to review the relevant visuals in a loop:
+- GPT-6.2-Astra-high
+- Fable-5.2-high
 
 Ask them to rate its appearance (and potential usability, if interactive) in many categories. Use whichever categories the user provides, or choose your own that make sense when not specified. Some examples include: 
 - readability;
