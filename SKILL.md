@@ -74,4 +74,6 @@ The agent that applies the changes starts all reviewers itself, as separate dele
 
 In a workflow, build the stop path (for example, a stop-flag file checked between rounds) into the script before launch.
 
+A round without a review from every reviewer is incomplete: start the missing reviewers again; do not count the round as finished or failed.
+
 Do not wait idle. When a result arrives, check its findings at once and decide what to fix while the other delegates run. However, do not edit scoped files while a delegate is still in the process of reviewing.
