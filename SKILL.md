@@ -70,4 +70,8 @@ If T3 tools are not listed, try direct capability calls. Outside T3, use native 
 
 Reviewers are read-only, work alone, start no subagents, and do not see each other's reviews. 
 
+The agent that applies the changes starts all reviewers itself, as separate delegates, at the end of each round and collects their reviews; a reviewer never starts, waits for, or relays another reviewer.
+
+In a workflow, build the stop path (for example, a stop-flag file checked between rounds) into the script before launch.
+
 Do not wait idle. When a result arrives, check its findings at once and decide what to fix while the other delegates run. However, do not edit scoped files while a delegate is still in the process of reviewing.
