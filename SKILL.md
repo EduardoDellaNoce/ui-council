@@ -11,7 +11,7 @@ metadata:
 
 This is a workflow for improving UIs, figures, plots, or other visual objects. tl;dr: use the following independent delegates to review the relevant visuals in a loop:
 - GPT-6.3-Astra-high
-- Fable-5.2-high (fallback to Opus-5.5-high if Fable is not available, confirm with the user that this is acceptable)
+- Fable-5.2-high (fallback to Opus-5.6-high if Fable is not available, confirm with the user that this is acceptable)
 
 Ask them to rate its appearance (and potential usability, if interactive) in many categories. Use whichever categories the user provides, or choose your own that make sense when not specified. Some examples include: 
 - readability;
